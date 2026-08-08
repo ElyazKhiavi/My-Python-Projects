@@ -1,36 +1,32 @@
-## 🧪 Day 10 Project Prompts
+# Multi-Unit Converter
 
-Now, to reinforce functions that **return values**, try one of these:
+## Core Concepts
+- **Functions with Outputs**: Writing functions that perform a calculation and `return` the result instead of printing directly.
+- **Higher-Order Functions**: Passing functions as arguments to other functions (e.g., passing `celsius_to_fahrenheit` into `run_conversion`).
+- **Try/Except Blocks**: Catching `ValueError` when converting strings to floats to prevent crashes on bad input.
+- **Code Reusability**: Using a generic `run_conversion` helper to handle the flow for all 3 categories, eliminating repeated logic.
 
-### 🔹 Project 1: Multi‑Converter
-
-- Write functions: `c_to_f(c)`, `f_to_c(f)`, `km_to_miles(km)`, `miles_to_km(miles)`, `kg_to_lbs(kg)`, `lbs_to_kg(lbs)`. Each returns a float.
-- Menu lets user pick conversion type, then input value. Display result.
-- After each conversion, ask "again?" or "back to menu".
-- Use your `is_float` for numeric input.
-- Keep running until user quits.
-
-Build a program that converts between different units. The user picks a conversion type, enters a value, and gets the result.
-
-**Requirements:**
-
-- Create a function for each conversion that **returns** the converted value (e.g., `celsius_to_fahrenheit(c)` returns `float`).
-- Conversion types: temperature (C ↔ F), distance (km ↔ miles), weight (kg ↔ lbs). At least three pairs.
-- A menu lets the user choose the conversion. Keep showing the menu until they quit.
-- After each conversion, ask if they want to convert another value of the same type, or go back to the main menu.
-- Use your input‑validation skills (like `is_float`) to ensure numbers are entered.
-
-**Example:**
-
+## Syntax & Examples
+**Returning values:**
+```python
+def celsius_to_fahrenheit(c):
+    return (c * 9/5) + 32
 ```
-Converter
-1. Temperature
-2. Distance
-3. Weight
-4. Quit
-Choose: 1
-Convert: Celsius to Fahrenheit (1) or Fahrenheit to Celsius (2)? 1
-Enter Celsius: 100
-100°C = 212.0°F
-Convert another? (y/n): n
+
+**Passing functions as arguments:**
+```python
+def run_conversion(unit1, unit2, func_1_to_2, func_2_to_1):
+    result = func_1_to_2(value)  # Calling the passed function
 ```
+
+**Input validation with try/except:**
+```python
+try:
+    return float(user_input)
+except ValueError:
+    print("Invalid input. Please enter a valid number.")
+```
+
+## Review Points
+- The `run_conversion` function acts as a wrapper, keeping the main menu clean and avoiding code duplication.
+- Formatting outputs with `:.2f` ensures clean, readable results (e.g., `212.00` instead of `212.00000001`).
