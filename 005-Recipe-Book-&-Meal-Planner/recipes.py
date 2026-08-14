@@ -1,0 +1,103 @@
+# Cooking Recipes
+recipes = {
+    "1": {
+        "name": "Sugar Cookies",
+        "servings": 24,
+        "ingredients": {
+            "flour": 300,
+            "sugar": 150,
+            "butter": 200,
+            "eggs": 2,
+            "vanilla": 5,
+        },
+        "emoji": "🍪",
+    },
+    "2": {
+        "name": "Chocolate Brownies",
+        "servings": 16,
+        "ingredients": {
+            "flour": 200,
+            "sugar": 250,
+            "butter": 150,
+            "eggs": 4,
+            "cocoa": 80,
+        },
+        "emoji": "🍫",
+    },
+    "3": {
+        "name": "Banana Bread",
+        "servings": 10,
+        "ingredients": {
+            "flour": 250,
+            "sugar": 100,
+            "butter": 100,
+            "eggs": 2,
+            "bananas": 3,
+        },
+        "emoji": "🍌",
+    },
+    "4": {
+        "name": "Vanilla Muffins",
+        "servings": 12,
+        "ingredients": {
+            "flour": 250,
+            "sugar": 100,
+            "eggs": 2,
+            "milk": 200,
+            "baking powder": 10,
+        },
+        "emoji": "🧁",
+    },
+    "5": {
+        "name": "Classic Pancakes",
+        "servings": 8,
+        "ingredients": {
+            "flour": 200,
+            "milk": 250,
+            "eggs": 2,
+            "butter": 50,
+            "sugar": 30,
+            "baking powder": 10,
+            "vanilla": 5,
+        },
+        "emoji": "🥞",
+    },
+    "6": {
+        "name": "Apple Crumble",
+        "servings": 6,
+        "ingredients": {
+            "apples": 4,
+            "flour": 150,
+            "butter": 100,
+            "sugar": 80,
+            "oatmeal": 100,
+        },
+        "emoji": "🍎",
+    },
+    "7": {
+        "name": "Rice Pudding",
+        "servings": 4,
+        "ingredients": {
+            "rice": 200,
+            "milk": 500,
+            "sugar": 80,
+            "eggs": 2,
+            "vanilla": 10,
+        },
+        "emoji": "🥣",
+    },
+    "8": {
+        "name": "Oatmeal Cookies",
+        "servings": 18,
+        "ingredients": {
+            "oatmeal": 200,
+            "flour": 150,
+            "sugar": 120,
+            "butter": 150,
+            "eggs": 2,
+            "vanilla": 5,
+            "baking soda": 5,
+        },
+        "emoji": "🍪",
+    },
+}
