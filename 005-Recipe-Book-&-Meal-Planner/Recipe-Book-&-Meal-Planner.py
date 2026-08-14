@@ -115,7 +115,8 @@ def check_pantry(name, scaled_ingredients):
 def cook_recipe(name, new_servings):
     for ingredient in new_servings:
         pantry[ingredient] = round((pantry[ingredient] - new_servings[ingredient]),2)
-    print(f"Cooking successful! Enjoy your {THE_RECIPES[name]['name'].title()} {THE_RECIPES[name]['emoji']}.")
+    recipe = THE_RECIPES[name]
+    print(f"Cooking successful! Enjoy your {recipe['name'].title()} {recipe['emoji']}.")
 
 
 def star_cooking():

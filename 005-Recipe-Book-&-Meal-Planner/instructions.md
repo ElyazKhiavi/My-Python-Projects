@@ -64,5 +64,3 @@ Scaled ingredients:
 Pantry check: all available.
 Cooking successful! Enjoy your Cookies.
 ```
-
----****
