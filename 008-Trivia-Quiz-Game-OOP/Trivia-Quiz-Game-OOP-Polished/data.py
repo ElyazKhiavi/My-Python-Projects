@@ -1,0 +1,17 @@
+question_data = [
+    {"text": "The highest-rated film on IMDb is 'The Shawshank Redemption'.", "answer": "True"},
+    {"text": "In 'Death Note', the main character is Light Yagami.", "answer": "True"},
+    {"text": "The game 'Fortnite' was first released in 2017.", "answer": "True"},
+    {"text": "The first computer mouse was made of wood.", "answer": "True"},
+    {"text": "In 'The Terminator', Arnold Schwarzenegger says 'I'll be back'.", "answer": "True"},
+    {"text": "In 'Fullmetal Alchemist', the protagonists are two brothers.", "answer": "True"},
+    {"text": "The original 'Super Mario Bros.' was released in 1985.", "answer": "True"},
+    {"text": "HTML stands for HyperText Markup Language.", "answer": "True"},
+    {"text": "In 'Forrest Gump', the famous line is 'Life is like a box of chocolates'.", "answer": "True"},
+    {"text": "In 'My Hero Academia', Deku is born with a powerful Quirk.", "answer": "False"},
+    {"text": "The game 'The Witcher 3: Wild Hunt' was released in 2015.", "answer": "True"},
+    {"text": "Google was founded in 1998.", "answer": "True"},
+    {"text": "In 'Jurassic Park', dinosaurs are cloned from DNA preserved in amber.", "answer": "True"},
+    {"text": "The main character of 'Sailor Moon' is named Usagi Tsukino.", "answer": "True"},
+    {"text": "The game 'Grand Theft Auto V' has sold over 100 million copies.", "answer": "True"},
+]
