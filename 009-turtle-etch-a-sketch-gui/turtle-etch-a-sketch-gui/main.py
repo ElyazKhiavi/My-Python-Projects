@@ -1,5 +1,5 @@
 import turtle
-from sketchBrain import Sketchy
+from sketch_brain import Sketchy
 
 screen = turtle.Screen()
 screen.setup(1500, 1500)

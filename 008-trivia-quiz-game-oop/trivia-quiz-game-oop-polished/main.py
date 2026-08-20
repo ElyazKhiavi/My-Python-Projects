@@ -4,7 +4,7 @@
 # Creates question bank from data, initialises QuizBrain, and runs the quiz.
 
 from data import question_data
-from quizBrain import QuizBrain, Question
+from quiz_brain import QuizBrain, Question
 
 
 def main():

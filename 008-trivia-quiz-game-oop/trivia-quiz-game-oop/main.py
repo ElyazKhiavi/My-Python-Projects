@@ -1,7 +1,7 @@
 ## Project 8 – Trivia Quiz Game (OOP)
 
 from data import question_data
-from quizBrain import QuizBrain, Question
+from quiz_brain import QuizBrain, Question
 
 
 def main():

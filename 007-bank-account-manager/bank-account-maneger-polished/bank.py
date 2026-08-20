@@ -2,7 +2,7 @@
 # --------
 # Manages a collection of BankAccount objects.
 
-from BankAccount import BankAccount
+from bank_account import BankAccount
 
 
 class Bank:

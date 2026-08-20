@@ -4,7 +4,7 @@
 # Sets up the screen, creates a Sketchy turtle, and binds keys.
 
 import turtle
-from sketchBrain import Sketchy
+from sketch_brain import Sketchy
 
 # -------------------------------
 # Key bindings (Dvorak layout)
