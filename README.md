@@ -14,6 +14,7 @@ Daily personal Python projects built alongside the 100 Days of Code course. This
 | 006 | [Text-Adventure-Maze](./006-Text-Adventure-Maze)               | Escape-room terminal game using dictionaries, state machines, and deep copied room data.                              |
 | 007 | [Bank-Account-Manager](./007-Bank-Account-Manager)             | OOP-based banking system with separate classes for accounts and the bank, handling transfers and transaction history. |
 | 008 | [Trivia-Quiz-Game-OOP](./008-Trivia-Quiz-Game-OOP)             | OOP trivia game using Question and QuizBrain classes to manage state, score tracking, and input validation.           |
+| 009 | [Turtle-Etch-A-Sketch-GUI](./009-Turtle-Etch‑A‑Sketch-GUI)     | Interactive drawing app using Turtle graphics, OOP inheritance, and custom keyboard event listeners.                  |
 
 ## 🛠️ Setup & Usage
 
@@ -28,6 +29,6 @@ Daily personal Python projects built alongside the 100 Days of Code course. This
 
 Each project folder contains:
 
-- Python scripts (e.g., `main.py`, `quizBrain.py`, or supplementary data files).
+- Python scripts (e.g., `main.py`, `sketchBrain.py`, or supplementary data files).
 - `Project-Name.md`: Polished repo notes detailing core concepts, syntax, and review points.
 - `00X-Project-Name.md`: Obsidian-style daily tracking note with metadata, goals, and reflections.
