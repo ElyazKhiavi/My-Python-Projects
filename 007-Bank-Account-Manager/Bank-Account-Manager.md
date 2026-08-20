@@ -1,5 +1,7 @@
 # Bank Account Manager (OOP)
 
+> ⏱️ **Time Spent Coding:** `~4h`
+
 ## Core Concepts
 
 - **Classes and Objects**: Transitioning from dictionaries to structured objects (`BankAccount` and `Bank`) that hold both data (attributes) and behavior (methods).

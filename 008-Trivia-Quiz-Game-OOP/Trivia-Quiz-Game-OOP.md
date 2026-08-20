@@ -1,5 +1,7 @@
 # Trivia Quiz Game (OOP)
 
+> ⏱️ **Time Spent Coding:** `~1h`
+
 ## Core Concepts
 
 - **Data-Model Separation**: Using a simple `Question` class to hold text and answer data, converting raw dictionaries into structured objects.
