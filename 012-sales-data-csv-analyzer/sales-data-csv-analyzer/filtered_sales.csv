@@ -1,0 +1,8 @@
+,OrderID,Region,Category,Sales
+0,1,North,Electronics,600.0
+2,3,North,Books,850.0
+4,5,West,Clothing,920.0
+6,7,South,Electronics,700.0
+8,9,West,Electronics,1100.0
+10,11,South,Clothing,550.0
+11,12,West,Books,680.0

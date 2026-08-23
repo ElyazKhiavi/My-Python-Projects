@@ -17,6 +17,7 @@ Daily personal Python projects built alongside the 100 Days of Code course. This
 | 009 | [Turtle-Etch-A-Sketch-GUI](./009-turtle-etch-a-sketch-gui)                                 | Interactive drawing app using Turtle graphics, OOP inheritance, and custom keyboard event listeners.                  | `~45m`     |
 | 010 | [Terminal-RPG-Combat-and-Inventory-System](./010-terminal-rpg-combat-and-inventory-system) | Turn-based RPG battle system using OOP inheritance, composition (inventory/items), and AI logic.                      | `~6h`      |
 | 011 | [Personal-Diary-App](./011-personal-diary-app)                                             | Terminal-based diary using file I/O (`r`, `w`, `a` modes), context managers, and `try/except` for missing files.      | `40m`      |
+| 012 | [Sales-Data-CSV-Analyzer](./012-sales-data-csv-analyzer)                                   | Uses pandas to read, filter, and analyze sales data, exporting high-value orders to a new CSV.                        | `~30m`     |
 
 ## 🛠️ Setup & Usage
 
