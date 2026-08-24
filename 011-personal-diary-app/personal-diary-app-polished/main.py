@@ -9,6 +9,7 @@
 #   'w' - write (creates/overwrites)
 #   'a' - append (creates if missing, but we require existence)
 
+
 def display_menu():
     """Show the main menu."""
     print("\n--- Personal Diary ---")
@@ -81,7 +82,7 @@ def read_entry():
         return
 
     with open(filename, "r", encoding="utf-8") as f:
-                content = f.read()
+        content = f.read()
     print("\n--- Diary Contents ---")
     print(content)
     print("----------------------\n")
@@ -99,7 +100,7 @@ def append_to_entry():
     text = input("Enter text to add: ")
     # 'a' mode appends to the end.
     with open(filename, "a", encoding="utf-8") as f:
-        f.write("\n" + text)   # newline before the new text
+        f.write("\n" + text)  # newline before the new text
 
     print(f"Text appended to '{filename}'.\n")
 
