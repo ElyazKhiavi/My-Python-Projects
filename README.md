@@ -19,6 +19,7 @@ Daily personal Python projects built alongside the 100 Days of Code course. This
 | 011 | [Personal-Diary-App](./011-personal-diary-app)                                                           | Terminal-based diary using file I/O (`r`, `w`, `a` modes), context managers, and `try/except` for missing files.      | `40m`      |
 | 012 | [Sales-Data-CSV-Analyzer](./012-sales-data-csv-analyzer)                                                 | Uses pandas to read, filter, and analyze sales data, exporting high-value orders to a new CSV.                        | `~30m`     |
 | 013 | [List-Comprehension-Transformer-And-Nato-Encoder](./013-list-comprehension-transformer-and-nato-encoder) | Replaces loops with Pythonic comprehensions to filter data and build a NATO phonetic encoder.                         | `~51m`     |
+| 014 | [Desktop-Multi-Converter-App](./014-desktop-multi-converter-app)                                         | Tkinter GUI converter using `**kwargs` helper functions, dynamic dropdowns, and grid layout management.               | `1h 27m`   |
 
 ## 🛠️ Setup & Usage
 
