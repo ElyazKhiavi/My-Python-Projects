@@ -2,7 +2,7 @@ import tkinter as tk
 
 # ---------- UI Constants ----------
 BGC = "lavender"
-BASE_FONT = ("Helvetica", 20)   # Slightly smaller for better fit
+BASE_FONT = ("Helvetica", 20)
 
 # ---------- Conversion Functions ----------
 def km_to_miles(km):
@@ -73,7 +73,7 @@ def validate_and_convert(entry_box, result_label, conversion_var):
     elif conversion_type == "Kilograms to Pounds":
         result, unit = kg_to_lbs(value)
     elif conversion_type == "Pounds to Kilograms":
-        result, unit = lbs_to_kg(value)   # FIXED: previously km_to_ml
+        result, unit = lbs_to_kg(value)
     else:
         result_label.config(text="Error: Unknown conversion", fg="red")
         return

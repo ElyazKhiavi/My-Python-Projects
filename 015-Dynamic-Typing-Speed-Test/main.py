@@ -1,0 +1,1 @@
+# Dynamic Typing Speed Test
